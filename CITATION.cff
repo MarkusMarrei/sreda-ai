@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: "SREDA AI — Multimodal Workstation"
+message: "If you use SREDA AI or reference its micro-orchestration and Win32 UMA memory optimization architecture, please cite both the software repository and the Zenodo technical report."
+type: software
+authors:
+  - family-names: "Marrei"
+    given-names: "Markus"
+    orcid: "https://orcid.org/0009-0008-8098-2652"
+    affiliation: "Independent Researcher"
+repository-code: "https://github.com/MarkusMarrei/sreda-ai"
+url: "https://zenodo.org/records/24914075"
+license: Apache-2.0
+version: "9.0-beta"
+date-released: "2026-12-07"
+keywords:
+  - "local-ai"
+  - "multimodal-ai"
+  - "unified-memory-architecture"
+  - "vulkan"
+  - "flash-attention"
+  - "gguf"
+  - "vit-gpt2"
+  - "whisper"
+  - "piper-tts"
+  - "sdxs-512"
+  - "sreda-boost"
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "Marrei"
+      given-names: "Markus"
+      orcid: "https://orcid.org/0009-0008-8098-2652"
+  title: "SREDA AI: A Micro-Orchestrated Local Multimodal Agent Workstation for Consumer UMA and APU Hardware"
+  year: 2026
+  month: 12
+  institution:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.24914075"
+  url: "https://doi.org/10.5281/zenodo.24914075"

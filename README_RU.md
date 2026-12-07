@@ -6,7 +6,9 @@
 
 <p align="center">
   <a href="README.md"><b>🇬🇧 English Version</b></a> •
-  <a href="README_RU.md"><b>🇷🇺 Русская версия (Текущая)</b></a>
+  <a href="README_RU.md"><b>🇷🇺 Русская версия (Текущая)</b></a> •
+  <a href="#-научный-отчёт-и-цитирование"><b>🔬 Научный отчёт (Zenodo)</b></a> •
+  <a href="https://orcid.org/0009-0008-8098-2652"><b>🪪 ORCID автора</b></a>
 </p>
 
 <p align="center">
@@ -15,6 +17,8 @@
 </p>
 
 <p align="center">
+  <a href="https://doi.org/10.5281/zenodo.24914075"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24914075.svg" alt="Zenodo DOI"></a>
+  <a href="https://orcid.org/0009-0008-8098-2652"><img src="https://img.shields.io/badge/ORCID-0009--0008--8098--2652-A6CE39.svg?logo=orcid&logoColor=white" alt="ORCID"></a>
   <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License">
   <img src="https://img.shields.io/badge/Version-v9.0--beta-red.svg" alt="Version">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows" alt="Platform">
@@ -224,6 +228,40 @@ SREDA-AI/
 - Все персональные пути, тестовые аудиозаписи и учетные записи очищены в репозитории.
 - Файл конфигурации провайдеров `backend/config/providers.json` по умолчанию содержит пустые шаблоны и добавлен в `.gitignore`.
 - Ваши локальные чаты, файлы RAG и сгенерированные медиафайлы хранятся исключительно на вашем ПК и не передаются третьим лицам.
+
+---
+
+## 🔬 Научный отчёт и цитирование
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24914075.svg)](https://doi.org/10.5281/zenodo.24914075)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--8098--2652-A6CE39.svg?logo=orcid&logoColor=white)](https://orcid.org/0009-0008-8098-2652)
+
+Двуязычный (**English + Русский**) научно-технический отчёт с описанием архитектуры, механизмов управления памятью и разобранных отказных сценариев **SREDA AI** опубликован в открытом архиве **Zenodo**:
+
+* **Название:** *SREDA AI: микро-оркестрованная локальная мультимодальная агентская рабочая станция для потребительских систем с архитектурой UMA и APU*
+* **Автор:** Маркус Маррей (Markus Marrei) · **ORCID:** [`0009-0008-8098-2652`](https://orcid.org/0009-0008-8098-2652)
+* **Дата публикации:** Декабрь 2026 (`v1.0.0`, `CC BY 4.0`)
+* **Страница публикации на Zenodo:** [https://zenodo.org/records/24914075](https://zenodo.org/records/24914075)
+* **Record DOI:** [`10.5281/zenodo.24914075`](https://doi.org/10.5281/zenodo.24914075) *(Concept DOI: [`10.5281/zenodo.24914074`](https://doi.org/10.5281/zenodo.24914074))*
+
+**Что подробно разобрано в статье:**
+- **Мультимодальная микро-оркестрация («Разделение труда»):** изоляция LLM на Vulkan (`llama-server.exe` + Flash Attention), зрение без расхода VRAM (`ViT-GPT2` ONNX на CPU), нативные бинарники речи (`whisper.cpp` + Piper VITS), 2-шаговая диффузия (`SDXS-512`), MusicGen INT8 / AudioLDM, RAG и Blender MCP.
+- **Системная служба Win32 SREDA Boost:** безопасная компактизация кэша Working Set через `EmptyWorkingSet`, приоритет `HIGH_PRIORITY_CLASS` и защитный белый список драйверов AMD, NVIDIA и Intel.
+- **Отказные сценарии и границы применимости:** исправление парсинга Git-LFS в Hugging Face Hub, стабилизация слушателей SPA, устранение коллизии псевдоэлементов FontAwesome и поддержка российских сертификатов для GigaChat.
+
+### Цитирование (BibTeX)
+```bibtex
+@techreport{marrei2026sredaai,
+  author       = {Marrei, Markus},
+  title        = {{SREDA AI: A Micro-Orchestrated Local Multimodal Agent Workstation for Consumer UMA and APU Hardware}},
+  year         = {2026},
+  month        = dec,
+  institution  = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24914075},
+  url          = {https://doi.org/10.5281/zenodo.24914075}
+}
+```
 
 ---
 

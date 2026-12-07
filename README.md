@@ -6,7 +6,9 @@
 
 <p align="center">
   <a href="README.md"><b>🇬🇧 English Version (Current)</b></a> •
-  <a href="README_RU.md"><b>🇷🇺 Читать на русском (Russian)</b></a>
+  <a href="README_RU.md"><b>🇷🇺 Читать на русском (Russian)</b></a> •
+  <a href="#-scientific-report--citation"><b>🔬 Scientific Report (Zenodo)</b></a> •
+  <a href="https://orcid.org/0009-0008-8098-2652"><b>🪪 Author ORCID</b></a>
 </p>
 
 <p align="center">
@@ -15,6 +17,8 @@
 </p>
 
 <p align="center">
+  <a href="https://doi.org/10.5281/zenodo.24914075"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24914075.svg" alt="Zenodo DOI"></a>
+  <a href="https://orcid.org/0009-0008-8098-2652"><img src="https://img.shields.io/badge/ORCID-0009--0008--8098--2652-A6CE39.svg?logo=orcid&logoColor=white" alt="ORCID"></a>
   <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License">
   <img src="https://img.shields.io/badge/Version-v9.0--beta-red.svg" alt="Version">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6.svg?logo=windows" alt="Platform">
@@ -224,6 +228,40 @@ System metadata and author attribution dynamically adjust:
 - All personal directories, local cache logs, and personal credentials have been completely scrubbed.
 - `backend/config/providers.json` provides clean template structures and is excluded via `.gitignore`.
 - Your local chat logs, RAG documents, and generated media remain 100% private on your machine.
+
+---
+
+## 🔬 Scientific Report & Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24914075.svg)](https://doi.org/10.5281/zenodo.24914075)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--8098--2652-A6CE39.svg?logo=orcid&logoColor=white)](https://orcid.org/0009-0008-8098-2652)
+
+A peer-archival bilingual (**English + Russian**) technical report documenting the engineering design, failure modes, and memory management algorithms of **SREDA AI** is published on **Zenodo**:
+
+* **Title:** *SREDA AI: A Micro-Orchestrated Local Multimodal Agent Workstation for Consumer UMA and APU Hardware*
+* **Author:** Markus Marrei · **ORCID:** [`0009-0008-8098-2652`](https://orcid.org/0009-0008-8098-2652)
+* **Publication Date:** December 2026 (`v1.0.0`, `CC BY 4.0`)
+* **Zenodo Record:** [https://zenodo.org/records/24914075](https://zenodo.org/records/24914075)
+* **Record DOI:** [`10.5281/zenodo.24914075`](https://doi.org/10.5281/zenodo.24914075) *(Concept DOI: [`10.5281/zenodo.24914074`](https://doi.org/10.5281/zenodo.24914074))*
+
+**Covered Topics in the Report:**
+- **Multimodal Micro-Orchestration ("Division of Labor"):** Isolating Vulkan LLM (`llama-server.exe` + Flash Attention), zero-VRAM CPU ONNX Vision (`ViT-GPT2`), native C++ speech (`whisper.cpp` + Piper VITS), distilled diffusion (`SDXS-512`), MusicGen INT8 / AudioLDM, RAG, and Blender MCP.
+- **Win32 SREDA Boost Engineering:** Reclaiming dormant RAM on Windows UMA/APU systems via `EmptyWorkingSet`, `HIGH_PRIORITY_CLASS` elevation, and a strict GPU-driver `SYSTEM_WHITELIST`.
+- **Resolved Failure Modes & Applicability Boundaries:** Hugging Face Git-LFS zero-size metadata parsing, SPA listener lifecycle stability, FontAwesome CSS `::before` icon collision fixes, and Russian Root CA TLS handling for GigaChat.
+
+### BibTeX Citation
+```bibtex
+@techreport{marrei2026sredaai,
+  author       = {Marrei, Markus},
+  title        = {{SREDA AI: A Micro-Orchestrated Local Multimodal Agent Workstation for Consumer UMA and APU Hardware}},
+  year         = {2026},
+  month        = dec,
+  institution  = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24914075},
+  url          = {https://doi.org/10.5281/zenodo.24914075}
+}
+```
 
 ---
 
